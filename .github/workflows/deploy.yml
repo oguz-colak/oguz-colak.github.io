@@ -43,7 +43,8 @@ jobs:
       - name: Merge EN build into TR build
         run: |
           if [ -d "_site_en/en" ]; then
-            cp -r _site_en/en _site/en
+            mkdir -p _site/en
+            cp -r _site_en/en/. _site/en/
           fi
 
       - name: Setup Pages
