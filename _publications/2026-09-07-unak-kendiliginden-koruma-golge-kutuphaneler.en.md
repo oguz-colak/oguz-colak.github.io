@@ -9,7 +9,7 @@ venue: "The Changing Strategic Position of Information Centers and New Paradigms
 authors: ["Oğuz Çolak"]
 bibtype: "inproceedings"
 doi: "10.6084/m9.figshare.34943011"
-paperurl: "https://doi.org/10.6084/m9.figshare.34943011"
+slidesurl: "https://doi.org/10.6084/m9.figshare.34943011"
 citation: "Çolak, O. (2026). &quot;Alternative Preservation Infrastructures: A Conceptual Examination of Shadow Libraries' Position in the Digital Preservation Ecosystem.&quot; <i>The Changing Strategic Position of Information Centers and New Paradigms, ÜNAK '26 Symposium Proceedings</i>. doi:10.6084/m9.figshare.34943011"
 excerpt: "This paper examines the alternative preservation infrastructure role of shadow libraries in the digital preservation ecosystem from a conceptual perspective."
 ---

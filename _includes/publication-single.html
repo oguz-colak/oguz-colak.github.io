@@ -44,6 +44,10 @@
         <a href="{{ post.paperurl }}" class="btn btn--small btn--paper"><i class="fa fa-file-pdf"></i> PDF</a>
         {% endif %}
 
+        {% if post.slidesurl %}
+        <a href="{{ post.slidesurl }}" class="btn btn--small btn--slides"><i class="fa fa-file-powerpoint"></i> Slides</a>
+        {% endif %}
+
         <button class="btn btn--small btn--cite" onclick="toggleBibtex('{{ post.url | slugify }}')">
           <i class="fa fa-quote-right"></i> Cite (BibTeX)
         </button>

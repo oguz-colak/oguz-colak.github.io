@@ -9,7 +9,7 @@ venue: "Bilgi Merkezlerinin Değişen Stratejik Konumu ve Yeni Paradigmalar, ÜN
 authors: ["Oğuz Çolak"]
 bibtype: "inproceedings"
 doi: "10.6084/m9.figshare.34943011"
-paperurl: "https://doi.org/10.6084/m9.figshare.34943011"
+slidesurl: "https://doi.org/10.6084/m9.figshare.34943011"
 citation: "Çolak, O. (2026). &quot;Alternatif Koruma Altyapıları: Gölge Kütüphanelerin Dijital Koruma Ekosistemindeki Konumu Üzerine Kavramsal Bir İnceleme.&quot; <i>Bilgi Merkezlerinin Değişen Stratejik Konumu ve Yeni Paradigmalar, ÜNAK ’26 Sempozyum Bildirileri</i>. doi:10.6084/m9.figshare.34943011"
 excerpt: "Bu bildiri, gölge kütüphanelerin dijital koruma ekosistemindeki alternatif koruma altyapısı rolünü kavramsal çerçevede incelemektedir."
 ---

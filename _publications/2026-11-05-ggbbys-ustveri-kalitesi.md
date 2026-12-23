@@ -9,7 +9,7 @@ venue: "Sürdürülebilirlik Ekseninde Bilgi ve Belge Yönetimi Disiplini, V. Ge
 authors: ["Oğuz Çolak"]
 bibtype: "inproceedings"
 doi: "10.6084/m9.figshare.34943023"
-paperurl: "https://doi.org/10.6084/m9.figshare.34943023"
+slidesurl: "https://doi.org/10.6084/m9.figshare.34943023"
 citation: "Çolak, O. (2026). &quot;Türkiye'deki Kütüphanecilik ve Bilgi Bilimi Dergilerinde Üstveri Kalitesi: Ulusal Yayın Platformları ve OpenAlex'in Karşılaştırmalı Analizi.&quot; <i>Sürdürülebilirlik Ekseninde Bilgi ve Belge Yönetimi Disiplini, V. Gelenekten Geleceğe Bilgi ve Belge Yönetimi Sempozyumu</i>. doi:10.6084/m9.figshare.34943023"
 excerpt: "Bu bildiri, Türkiye'deki kütüphanecilik ve bilgi bilimi dergilerinde üstveri kalitesini ulusal yayın platformları ve OpenAlex kapsamında karşılaştırmalı olarak incelemektedir."
 ---

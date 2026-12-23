@@ -9,7 +9,7 @@ venue: "The Role of Academic Libraries and Innovative Services in the Scholarly 
 authors: ["Oğuz Çolak"]
 bibtype: "inproceedings"
 doi: "10.6084/m9.figshare.32358780"
-paperurl: "https://doi.org/10.6084/m9.figshare.32358780"
+slidesurl: "https://doi.org/10.6084/m9.figshare.32358780"
 citation: "Çolak, O. (2024). &quot;Improving Data Literacy Competencies of Librarians: A Study in the Context of the Library Carpentry Initiative.&quot; <i>The Role of Academic Libraries and Innovative Services in the Scholarly Communication Ecosystem, ÜNAK ’24 Symposium Proceeding</i>. doi:10.6084/m9.figshare.32358780"
 excerpt: "Bu bildiri, kütüphanecilerin veri okuryazarlığı yetkinliklerinin Library Carpentry girişimi bağlamında geliştirilmesini incelemektedir."
 ---

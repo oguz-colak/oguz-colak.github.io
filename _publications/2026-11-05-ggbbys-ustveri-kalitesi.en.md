@@ -9,7 +9,7 @@ venue: "Information and Records Management Discipline in the Axis of Sustainabil
 authors: ["Oğuz Çolak"]
 bibtype: "inproceedings"
 doi: "10.6084/m9.figshare.34943023"
-paperurl: "https://doi.org/10.6084/m9.figshare.34943023"
+slidesurl: "https://doi.org/10.6084/m9.figshare.34943023"
 citation: "Çolak, O. (2026). &quot;Metadata Quality in Library and Information Science Journals in Türkiye: A Comparative Analysis of National Publishing Platforms and OpenAlex.&quot; <i>Information and Records Management Discipline in the Axis of Sustainability, V. From Tradition to Future Information and Records Management Symposium</i>. doi:10.6084/m9.figshare.34943023"
 excerpt: "This paper examines metadata quality in library and information science journals in Türkiye through a comparative analysis of national publishing platforms and OpenAlex."
 ---

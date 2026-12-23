@@ -92,6 +92,7 @@
 
 /* Apply semantic colors to icons only for better text contrast */
 .btn--paper i { color: #d93025; }
+.btn--slides i { color: #d24726; }
 .btn--cite i { color: #1a73e8; }
 .btn--ris i { color: #1e8e3e; }
 
@@ -166,6 +167,7 @@ html[data-theme="dark"] {
   }
 
   .btn--paper { color: #f28b82; &:hover, &:focus { color: #f6aea9; }}
+  .btn--slides { color: #f08a5d; &:hover, &:focus { color: #f6ad8a; }}
   .btn--cite { color: #8ab4f8; &:hover, &:focus { color: #aecbfa; }}
   .btn--ris { color: #81c995; &:hover, &:focus { color: #a8dab5; }}
 }
