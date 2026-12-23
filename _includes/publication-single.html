@@ -45,7 +45,7 @@
         {% endif %}
 
         {% if post.slidesurl %}
-        <a href="{{ post.slidesurl }}" class="btn btn--small btn--slides"><i class="fa fa-file-powerpoint"></i> Slides</a>
+        <a href="{{ post.slidesurl }}" class="btn btn--small btn--slides"><i class="fa fa-file-powerpoint"></i> {% if site.locale == "tr" %}Yansılar{% else %}Slides{% endif %}</a>
         {% endif %}
 
         <button class="btn btn--small btn--cite" onclick="toggleBibtex('{{ post.url | slugify }}')">
